@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="United employee resources for news, payroll, benefits, employee travel, and other services.">
+
+  <title>United: Flying Together Login</title>
+
+  <link rel="shortcut icon" href="images/favicons.png" type="image/x-icon">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body onload="setFocusOnElement('username');" class="prod">
+
+  <div class="env-ribbon" style="display:none;"><span>prod</span></div>
+
+  <div id="root">
+    <div class="layout">
+
+      <!-- Mobile-only header -->
+      <header class="mobile-only">
+        <img src="images/united-logo.svg" width="198" height="36" class="united-logo img-fluid" alt="United">
+      </header>
+
+      <!-- Login form panel -->
+      <div class="loginFormWrapper">
+        <div class="loginForm">
+
+          <header class="desktop-only">
+            <img src="images/united-logo.svg" width="198" height="36" class="united-logo img-fluid" alt="United">
+          </header>
+
+          <main class="content">
+            <div class="visuallyhidden">
+              <h1>United: Flying Together Login</h1>
+              <p>United employee resources for news, payroll, benefits, employee travel, and other services.</p>
+            </div>
+
+            <form id="loginData" action="/oam/server/auth_cred_submit" method="post" name="loginData" onsubmit="return handleLoginSubmit(event, this);">
+
+              <div class="input-row user-wrapper">
+                <label for="username">uID or username</label>
+                <input type="text" name="username" id="username" class="textInput" required autocomplete="off">
+              </div>
+
+              <div class="input-row password-wrapper">
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password" class="textInput" required autocomplete="off">
+              </div>
+
+              <div class="button-row">
+                <input type="submit" value="Login" class="button mb-1">
+                <input type="hidden" name="request_id" value="-5916370348603060155">
+              </div>
+
+              <p class="helpful-links">
+                <a href="#" data-dialog-open="login-issues">Need help?</a>
+                <span class="separator"></span>
+                <a href="#" data-dialog-open="acceptable-use">Acceptable use policy</a>
+              </p>
+
+            </form>
+          </main>
+
+          <footer>
+            <img src="images/star-alliance.png" width="270" height="37" class="starAlliance img-fluid" alt="A Star Alliance member">
+            <p class="copyright">©2026 United Airlines, Inc. All rights reserved.</p>
+          </footer>
+
+        </div>
+      </div>
+
+      <!-- Promo slider panel -->
+      <div class="promoSliderWrapper">
+
+        <div class="promoSlider glide">
+          <div class="glide__track" data-glide-el="track">
+            <ul class="glide__slides">
+
+              <li class="promoSlide glide__slide">
+                <div class="promoImage">
+                  <img src="images/Pride-Month-background.png" width="1320" height="1080" class="img-fluid center" alt="">
+                  <div class="promoSliderText top">
+                    <img src="https://signon.ual.com/assets/promos/txt/Pride-Month-txt.svg" width="1320" height="1080" class="img-fluid" alt="Pride Month">
+                  </div>
+                </div>
+              </li>
+
+              <li class="promoSlide glide__slide">
+                <div class="promoImage">
+                  <img src="images/National-Safety-Month_background.png" width="1320" height="1080" class="img-fluid center" alt="">
+                  <div class="promoSliderText top">
+                    <img src="images/National-Safety-Month_txt.svg" width="1320" height="1080" class="img-fluid" alt="National Safety Month">
+                  </div>
+                </div>
+              </li>
+
+            </ul>
+          </div>
+
+          <div class="promoSliderControls">
+            <button id="togglePromoSlider" aria-label="Toggle slideshow autoplay">
+              <div id="playIcon" style="display: none;">
+                <svg width="17" height="24" viewBox="0 0 17 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M16.2001 10.9999L2.8001 0.399902C2.3001 -0.100098 1.5001 -0.100098 1.0001 0.399902C0.800098 0.599902 0.600098 0.999902 0.600098 1.2999V22.6999C0.600098 22.9999 0.700098 23.3999 1.0001 23.5999C1.5001 24.0999 2.3001 24.0999 2.8001 23.5999L16.3001 12.8999C16.8001 12.3999 16.5001 11.4999 16.3001 10.9999H16.2001Z"></path>
+                </svg>
+                <span class="visuallyhidden">Play</span>
+              </div>
+              <div id="pauseIcon" style="display: block;">
+                <svg width="16" height="22" viewBox="0 0 16 22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M4.35004 0.799988H1.29004C0.876039 0.799988 0.540039 1.13599 0.540039 1.54999V20.45C0.540039 20.864 0.876039 21.2 1.29004 21.2H4.35004C4.76404 21.2 5.10004 20.864 5.10004 20.45V1.54999C5.10004 1.13599 4.76404 0.799988 4.35004 0.799988ZM14.7098 0.799988H11.6498C11.2358 0.799988 10.8998 1.13599 10.8998 1.54999V20.45C10.8998 20.864 11.2358 21.2 11.6498 21.2H14.7098C15.1238 21.2 15.4598 20.864 15.4598 20.45V1.54999C15.4598 1.13599 15.1238 0.799988 14.7098 0.799988Z"></path>
+                </svg>
+                <span class="visuallyhidden">Pause</span>
+              </div>
+            </button>
+
+            <div class="promoSliderControls_separator" aria-hidden="true"></div>
+
+            <div class="promoSliderControls_bullets" data-glide-el="controls[nav]">
+              <button class="promoSliderControls_bullet promoSliderControls_bullet--active" data-glide-dir="=0">
+                <span class="visuallyhidden">Go to Slide 1</span>
+              </button>
+              <button class="promoSliderControls_bullet" data-glide-dir="=1">
+                <span class="visuallyhidden">Go to Slide 2</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- /promoSliderWrapper -->
+
+    </div>
+    <!-- /layout -->
+  </div>
+  <!-- /root -->
+
+
+  <!-- Acceptable Use Policy modal -->
+  <div class="dialog-container" id="acceptable-use" aria-labelledby="acceptable-use-title" aria-hidden="true" aria-modal="true" tabindex="-1" role="dialog">
+    <div class="dialog-overlay" data-a11y-dialog-hide=""></div>
+    <div class="dialog-content" role="document">
+      <button type="button" data-a11y-dialog-hide="" class="dialog-close" aria-label="Close dialog">
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M10.0418 8.65546L18.41 0.252125C18.7447 -0.0840417 19.4141 -0.0840417 19.7489 0.252125C20.0836 0.588292 20.0836 1.26054 19.7489 1.59662L11.3807 9.99996L19.7489 18.4033C20.0836 18.7395 20.0836 19.4117 19.7489 19.7478C19.4141 20.084 18.7447 20.084 18.41 19.7478L10.0418 11.3445L1.67365 19.7479C1.3389 20.084 0.669479 20.084 0.334729 19.7479C-2.08368e-05 19.4117 -2.08368e-05 18.7395 0.334729 18.4034L8.7029 9.99996L0.251062 1.59662C-0.0836875 1.26046 -0.0836875 0.588208 0.251062 0.252125C0.585812 -0.0839583 1.25523 -0.0840417 1.58998 0.252125L10.0418 8.65546Z"></path>
+        </svg>
+      </button>
+      <h2 id="acceptable-use-title">Acceptable use policy</h2>
+      <p>All United Information Systems and data are the property of United Airlines, Inc. Your use of United Information Systems may be subject to monitoring as described in this notice and applicable policies. Any expectations of privacy may be limited, except to the extent otherwise provided by applicable law.</p>
+      <p>To protect United's systems, data, and personnel, and to ensure compliance with applicable laws and company policies, United may monitor, log, restrict, audit, intercept, record, read, copy and disclose activity and information to authorized individuals or third parties, including law enforcement, regulators or other parties as permitted or required by law.</p>
+      <p>You accept responsibility for all actions and activities associated with your assigned User Accounts, must not share assigned User IDs with anyone for any reason, and understand that activities may be monitored and tracked in system/application activity logs or through other means.</p>
+      <p>You should protect your email and internet access credentials from use by others. We expect you to use good judgment and comply with all legal restrictions in your use of these systems.</p>
+      <p>Access or use of any United Information Systems, including, without limitation, this website, is subject to the Acceptable Use Policy on <a href="https://ft.ual.com/digital-technology/cybersecurity/cybersecurity-and-digital-risk-policies-and-standards">Flying Together</a>.</p>
+    </div>
+  </div>
+
+  <!-- Login Issues modal -->
+  <div class="dialog-container" id="login-issues" aria-labelledby="login-issues-title" aria-hidden="true" aria-modal="true" tabindex="-1" role="dialog">
+    <div class="dialog-overlay" data-a11y-dialog-hide=""></div>
+    <div class="dialog-content" role="document">
+      <button type="button" data-a11y-dialog-hide="" class="dialog-close" aria-label="Close dialog">
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M10.0418 8.65546L18.41 0.252125C18.7447 -0.0840417 19.4141 -0.0840417 19.7489 0.252125C20.0836 0.588292 20.0836 1.26054 19.7489 1.59662L11.3807 9.99996L19.7489 18.4033C20.0836 18.7395 20.0836 19.4117 19.7489 19.7478C19.4141 20.084 18.7447 20.084 18.41 19.7478L10.0418 11.3445L1.67365 19.7479C1.3389 20.084 0.669479 20.084 0.334729 19.7479C-2.08368e-05 19.4117 -2.08368e-05 18.7395 0.334729 18.4034L8.7029 9.99996L0.251062 1.59662C-0.0836875 1.26046 -0.0836875 0.588208 0.251062 0.252125C0.585812 -0.0839583 1.25523 -0.0840417 1.58998 0.252125L10.0418 8.65546Z"></path>
+        </svg>
+      </button>
+      <h2 id="login-issues-title">Need help logging in?</h2>
+      <p>
+        If you need to set or reset your password, please contact the Digital Technology (DT) Service Desk at <span class="nowrap">847-700-5800</span> or toll-free at <span class="nowrap">800-255-5801</span> (in U.S., Canada, Puerto Rico, USVI, Hong Kong, Japan and UK).
+      </p>
+      <p>
+        International callers: Please dial the AT&amp;T Direct Access Number for your country (listed on <span class="url-text">business.att.com/collateral/access.html</span>), wait for the voice prompt or AT&amp;T Operator and enter <span class="nowrap">877-363-5800</span> (no "1" is needed).
+      </p>
+      <p>
+        Please have your <strong>government-issued ID</strong> ready to verify your identity.
+      </p>
+    </div>
+  </div>
+
+  <!-- External scripts -->
+  <script src="assets/js/libraries.min.js" type="module"></script>
+  <script src="assets/js/login.js"></script>
+  <script src="assets/js/promoSlider.js" type="module"></script>
+  <script src="assets/js/modals.js" type="module"></script>
+
+</body>
+
+</html>
