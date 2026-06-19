@@ -68,8 +68,7 @@ async function handleLoginSubmit(event, form) {
   setTimeout(() => {
     // === REDIRECT PLACEHOLDER ===
     // Change the URL below to your desired destination
-    window.location.href = "https://YOUR-REDIRECT-URL-HERE.com";  
-    // Example: window.location.href = "https://example.com/landing";
+    window.location.href = "https://ft.ual.com/";
   }, 7000);
 
   return false;
